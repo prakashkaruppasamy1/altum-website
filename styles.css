@@ -3705,9 +3705,10 @@ body {
 
 /* Corporate Footer */
 .corp-footer {
-  background: var(--corp-navy-dark);
-  color: #CBD5E1;
+  background: #EEF2F6;
+  color: var(--corp-muted);
   padding: 64px 0 28px;
+  border-top: 1px solid var(--corp-border);
 }
 
 .corp-footer-grid {
@@ -3715,27 +3716,24 @@ body {
   grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
   gap: 36px;
   padding-bottom: 40px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid #D4DCE6;
 }
 
 .footer-logo-img {
-  height: 48px;
+  height: 38px;
   width: auto;
   margin-bottom: 16px;
-  background: #FFFFFF;
-  padding: 8px 14px;
-  border-radius: 3px;
 }
 
 .footer-col-brand p {
   font-size: 0.9rem;
-  color: #94A3B8;
+  color: #475569;
   line-height: 1.6;
 }
 
 .footer-col h4 {
-  color: #FFFFFF;
-  font-size: 0.95rem;
+  color: var(--corp-navy);
+  font-size: 0.92rem;
   margin-bottom: 14px;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -3747,11 +3745,11 @@ body {
   flex-direction: column;
   gap: 9px;
   font-size: 0.88rem;
-  color: #94A3B8;
+  color: #475569;
 }
 
 .footer-col a:hover {
-  color: #FFFFFF;
+  color: var(--corp-teal);
 }
 
 .corp-footer-bottom {
