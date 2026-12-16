@@ -165,7 +165,7 @@ function initContactForm() {
 
   if (!form) return;
 
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     // Basic validation
@@ -178,17 +178,30 @@ function initContactForm() {
       return;
     }
 
-    // Submit state simulation
     const originalBtnContent = submitBtn.innerHTML;
     submitBtn.disabled = true;
-    submitBtn.innerHTML = '<span>Processing Request...</span>';
+    submitBtn.innerHTML = '<span>Sending Request...</span>';
 
-    setTimeout(() => {
-      form.style.display = 'none';
-      successBox.style.display = 'block';
+    try {
+      const formData = new FormData(form);
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData
+      });
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        form.style.display = 'none';
+        successBox.style.display = 'block';
+      } else {
+        alert(result.message || 'Could not send request. Please try again or email prakash@altumtec.com.');
+      }
+    } catch (err) {
+      alert('Network error while sending request. Please try again or call +91 96559 18908.');
+    } finally {
       submitBtn.disabled = false;
       submitBtn.innerHTML = originalBtnContent;
-    }, 900);
+    }
   });
 
   if (resetBtn) {
