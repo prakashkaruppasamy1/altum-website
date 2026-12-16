@@ -3719,10 +3719,12 @@ body {
 }
 
 .footer-logo-img {
-  height: 36px;
+  height: 48px;
   width: auto;
   margin-bottom: 16px;
-  filter: brightness(0) invert(1);
+  background: #FFFFFF;
+  padding: 8px 14px;
+  border-radius: 3px;
 }
 
 .footer-col-brand p {
