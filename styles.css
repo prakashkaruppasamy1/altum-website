@@ -2907,13 +2907,14 @@ body {
   font-size: 0.95rem;
 }
 
-/* Full-Bleed Corporate Hero Slider */
+/* Full-Bleed Corporate Hero Slider — Light Architectural Theme */
 .corp-hero {
   position: relative;
   width: 100%;
   min-height: 580px;
-  background: var(--corp-navy-dark);
+  background: #F4F7FA;
   overflow: hidden;
+  border-bottom: 1px solid var(--corp-border);
 }
 
 .hero-slides {
@@ -2926,7 +2927,7 @@ body {
   position: absolute;
   inset: 0;
   background-size: cover;
-  background-position: center;
+  background-position: right center;
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.6s ease, visibility 0.6s ease;
@@ -2943,7 +2944,7 @@ body {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(95deg, rgba(7, 25, 48, 0.92) 0%, rgba(11, 37, 69, 0.78) 52%, rgba(11, 37, 69, 0.28) 100%);
+  background: linear-gradient(95deg, rgba(248, 250, 252, 0.97) 0%, rgba(244, 247, 250, 0.92) 44%, rgba(244, 247, 250, 0.35) 72%, rgba(244, 247, 250, 0.04) 100%);
 }
 
 .hero-inner {
@@ -2953,7 +2954,7 @@ body {
 }
 
 .hero-copy {
-  max-width: 680px;
+  max-width: 620px;
 }
 
 .corp-eyebrow {
@@ -2963,32 +2964,53 @@ body {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #5EEAD4;
+  color: var(--corp-teal);
   margin-bottom: 16px;
 }
 
 .corp-hero-title {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: clamp(2.1rem, 4vw, 3.25rem);
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
   font-weight: 800;
   line-height: 1.14;
-  color: #FFFFFF;
+  color: var(--corp-navy);
   margin-bottom: 18px;
   letter-spacing: -0.02em;
 }
 
 .corp-hero-sub {
-  font-size: 1.06rem;
+  font-size: 1.05rem;
   line-height: 1.65;
-  color: #E2E8F0;
+  color: #334155;
   margin-bottom: 30px;
-  max-width: 600px;
+  max-width: 560px;
 }
 
 .hero-cta-row {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
+}
+
+.corp-hero .btn-corp-primary {
+  background: var(--corp-teal);
+  border-color: var(--corp-teal);
+}
+
+.corp-hero .btn-corp-primary:hover {
+  background: var(--corp-navy);
+  border-color: var(--corp-navy);
+}
+
+.corp-hero .btn-corp-ghost {
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--corp-navy);
+  border-color: var(--corp-navy);
+}
+
+.corp-hero .btn-corp-ghost:hover {
+  background: var(--corp-navy);
+  color: #FFFFFF;
 }
 
 .hero-controls {
@@ -3014,14 +3036,14 @@ body {
   width: 32px;
   height: 4px;
   border: none;
-  background: rgba(255, 255, 255, 0.35);
+  background: rgba(11, 37, 69, 0.22);
   cursor: pointer;
   transition: background 0.2s ease, width 0.2s ease;
 }
 
 .hero-dot.active {
   width: 48px;
-  background: #5EEAD4;
+  background: var(--corp-teal);
 }
 
 .hero-arrows {
@@ -3032,18 +3054,19 @@ body {
 .hero-arrow {
   width: 38px;
   height: 38px;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  background: rgba(7, 25, 48, 0.55);
-  color: #FFFFFF;
+  border: 1px solid var(--corp-border);
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--corp-navy);
   font-size: 1rem;
   cursor: pointer;
   border-radius: 2px;
-  transition: background 0.2s ease;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .hero-arrow:hover {
   background: var(--corp-teal);
   border-color: var(--corp-teal);
+  color: #FFFFFF;
 }
 
 /* Corporate KPI Strip */
