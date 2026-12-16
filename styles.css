@@ -2864,20 +2864,20 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--corp-navy);
+  background: var(--corp-teal);
   color: #FFFFFF;
   font-weight: 600;
   font-size: 0.9rem;
   padding: 11px 24px;
   border-radius: 3px;
-  border: 1px solid var(--corp-navy);
+  border: 1px solid var(--corp-teal);
   cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease;
 }
 
 .btn-corp-primary:hover {
-  background: var(--corp-teal);
-  border-color: var(--corp-teal);
+  background: var(--corp-navy);
+  border-color: var(--corp-navy);
   color: #FFFFFF;
 }
 
@@ -3637,9 +3637,11 @@ body {
 
 /* Customers Band */
 .corp-customers-band {
-  background: var(--corp-navy);
-  color: #FFFFFF;
+  background: #EEF2F6;
+  color: var(--corp-navy);
   padding: 44px 0;
+  border-top: 1px solid var(--corp-border);
+  border-bottom: 1px solid var(--corp-border);
 }
 
 .customers-band-inner {
@@ -3651,12 +3653,12 @@ body {
 }
 
 .customers-copy .corp-tag {
-  color: #5EEAD4;
+  color: var(--corp-teal);
 }
 
 .customers-copy h3 {
   font-size: 1.45rem;
-  color: #FFFFFF;
+  color: var(--corp-navy);
   margin: 0;
 }
 
@@ -3668,6 +3670,7 @@ body {
 
 .customer-tile {
   background: #FFFFFF;
+  border: 1px solid var(--corp-border);
   padding: 12px 24px;
   border-radius: 3px;
   display: flex;
