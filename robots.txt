@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://altumtec.com/sitemap.xml
