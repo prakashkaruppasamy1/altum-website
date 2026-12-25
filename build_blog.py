@@ -220,6 +220,11 @@ def site_header(active_blog: bool = True) -> str:
         <a href="tel:+919655918908">+91 96559 18908</a>
         <span class="utility-sep">|</span>
         <a href="mailto:prakash@altumtec.com">prakash@altumtec.com</a>
+        <span class="utility-sep">|</span>
+        <a href="https://www.linkedin.com/company/altumsystems/" target="_blank" rel="noopener noreferrer" class="utility-social" aria-label="Altum Systems on LinkedIn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          <span>LinkedIn</span>
+        </a>
       </div>
     </div>
   </div>
@@ -265,6 +270,12 @@ def site_footer() -> str:
         <p>
           24/7 On-Machine Retrofit Quality Partner for Circular Knitting Machines. Engineered in Coimbatore for Global Knitting Mills.
         </p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/altumsystems/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Altum Systems on LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            <span>Follow on LinkedIn</span>
+          </a>
+        </div>
       </div>
 
       <div class="footer-col">
@@ -331,10 +342,12 @@ def render_post_page(post: dict[str, Any], all_posts: list[dict[str, Any]]) -> s
         "image": image_url,
         "datePublished": date_iso,
         "dateModified": date_iso,
-        "author": {"@type": "Organization", "name": post.get("author", "Altum Systems"), "url": SITE_URL},
+        "author": {"@type": "Organization", "name": post.get("author", "Altum Systems"), "url": SITE_URL, "sameAs": ["https://www.linkedin.com/company/altumsystems/"]},
         "publisher": {
             "@type": "Organization",
             "name": "Altum Systems",
+            "url": SITE_URL,
+            "sameAs": ["https://www.linkedin.com/company/altumsystems/"],
             "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/altum-logo.png"},
         },
         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
@@ -525,7 +538,7 @@ def render_blog_index(posts: list[dict[str, Any]]) -> str:
         "name": "Altum Systems Engineering & Knitting Quality Blog",
         "description": "Technical guides on AI fabric inspection, Lycra defect detection, circular knitting stop-motion automation, and OEE tracking.",
         "url": canonical,
-        "publisher": {"@type": "Organization", "name": "Altum Systems", "url": SITE_URL},
+        "publisher": {"@type": "Organization", "name": "Altum Systems", "url": SITE_URL, "sameAs": ["https://www.linkedin.com/company/altumsystems/"]},
     }
 
     return f"""<!DOCTYPE html>

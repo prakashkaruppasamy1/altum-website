@@ -2822,6 +2822,12 @@ body {
   color: #FFFFFF;
 }
 
+.utility-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
 /* Corporate Header */
 .site-header {
   background: #FFFFFF;
@@ -3777,6 +3783,30 @@ body {
   font-size: 0.9rem;
   color: #475569;
   line-height: 1.6;
+}
+
+.footer-social {
+  margin-top: 16px;
+}
+
+.footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 13px;
+  border-radius: 6px;
+  border: 1px solid #CBD5E1;
+  background: #FFFFFF;
+  color: var(--corp-navy);
+  font-size: 0.84rem;
+  font-weight: 600;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.footer-social-link:hover {
+  border-color: #0A66C2;
+  color: #0A66C2;
+  background: #F8FAFC;
 }
 
 .footer-col h4 {
