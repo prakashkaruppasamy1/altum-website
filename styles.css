@@ -3726,6 +3726,20 @@ body {
   margin-bottom: 6px;
 }
 
+.contact-person-linkedin {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #0A66C2;
+}
+
+.contact-person-linkedin:hover {
+  text-decoration: underline;
+}
+
 .corp-contact-list {
   display: flex;
   flex-direction: column;
