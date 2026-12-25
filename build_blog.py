@@ -431,7 +431,7 @@ def render_post_page(post: dict[str, Any], all_posts: list[dict[str, Any]]) -> s
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=15">
+  <link rel="stylesheet" href="/styles.css?v=16">
   <link rel="icon" type="image/png" href="/assets/altum-favicon.png?v=3">
 
   <script type="application/ld+json">{json.dumps(article_schema, ensure_ascii=False)}</script>
@@ -560,7 +560,7 @@ def render_blog_index(posts: list[dict[str, Any]]) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=15">
+  <link rel="stylesheet" href="/styles.css?v=16">
   <link rel="icon" type="image/png" href="/assets/altum-favicon.png?v=3">
   <script type="application/ld+json">{json.dumps(blog_schema, ensure_ascii=False)}</script>
 </head>
