@@ -170,11 +170,18 @@ function initContactForm() {
 
     // Basic validation
     const fullName = document.getElementById('fullName').value.trim();
-    const millName = document.getElementById('millName').value.trim();
-    const email = document.getElementById('email').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const cityLocation = document.getElementById('cityLocation').value.trim();
+    const machineCount = document.getElementById('machineCount').value.trim();
+    const privacyConsent = document.getElementById('privacyConsent');
 
-    if (!fullName || !millName || !email) {
-      alert('Please fill in all required fields.');
+    if (!fullName || !phone || !cityLocation || !machineCount) {
+      alert('Please fill in your name, mobile number, mill location, and number of circular machines.');
+      return;
+    }
+
+    if (privacyConsent && !privacyConsent.checked) {
+      alert('Please agree to the Privacy Notice before submitting.');
       return;
     }
 

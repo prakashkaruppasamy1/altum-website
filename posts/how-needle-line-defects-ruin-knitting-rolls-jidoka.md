@@ -1,17 +1,17 @@
 ---
 title: "The 3:00 AM Roll Killer: How Needle Line Defects Ruin Knitting Rolls (And What Toyota’s Jidoka Teaches Us)"
 metaTitle: "The 3:00 AM Roll Killer: Needle Line Defects & Jidoka in Circular Knitting | Altum Systems"
-description: "Discover how needle line defects silently destroy 20-25 kg circular knitting rolls during night shifts. Learn how Toyota's Jidoka (Autonomation) and real-time inline inspection at Askara Mills, Dindigul stop defects immediately."
+description: "Discover how needle line defects silently destroy 20-25 kg circular knitting rolls during night shifts. Learn how Toyota's Jidoka (Autonomation) and real-time inline inspection at Akshara Mills, Dindigul stop defects within max 2 inches."
 slug: "how-needle-line-defects-ruin-knitting-rolls-jidoka"
 date: "2026-12-25"
-author: "AltumTec Engineering Team"
+author: "Altum Systems Engineering Team"
 category: "Circular Knitting Quality Assurance"
 keywords:
   - needle line defects
   - circular knitting quality control
   - Jidoka in textiles
   - AI fabric inspection
-  - Askara Mills Dindigul
+  - Akshara Mills Dindigul
   - zero defect knitting
   - under-cylinder camera retrofit
   - stop-motion defect detection
@@ -51,13 +51,13 @@ When a **needle line** goes unnoticed:
 2. **Hidden Energy & Overhead Waste:** You paid electricity, labor, and machine depreciation to knit a defective roll.
 3. **Buyer Disputes & Penalties:** Even a faint **vertical needle line** missed at the checking table can trigger dyeing rejections, chargebacks, and damaged trust with export buyers.
 
-## Captured Live on the Floor: **Needle Line Defects** at **Askara Mills, Dindigul**
+## Captured Live on the Floor: **Needle Line Defects** at **Akshara Mills, Dindigul**
 
-At **Askara Mills in Dindigul**, the team faced this exact industry-wide challenge. Instead of accepting **needle line wastage** as "just part of knitting," they deployed **AltumTec’s inline under-cylinder camera inspection system** right where the fabric is born.
+At **Akshara Mills in Dindigul**, the team faced this exact industry-wide challenge. Instead of accepting **needle line wastage** as "just part of knitting," they deployed **Altum AI Fabric Scanner** (inline under-cylinder camera inspection) right where the fabric is born.
 
-Below are actual **`needle_line` defect frames** captured live during production at **Askara Mills, Dindigul**—detected within centimeters of formation before the roll could be ruined:
+Below are actual **`needle_line` defect frames** captured live during production at **Akshara Mills, Dindigul**—detected within max 2 inches of formation before the roll could be ruined:
 
-![Figure 1: Real-time AI vision detection catching a continuous vertical needle line at Askara Mills, Dindigul.](/assets/defects_needleline_for_blog/defect_2026-12-16_12-33-31.jpg)
+![Figure 1: Real-time AI vision detection catching a continuous vertical needle line at Akshara Mills, Dindigul.](/assets/defects_needleline_for_blog/defect_2026-12-16_12-33-31.jpg)
 
 ![Figure 2: Inline under-cylinder camera isolating subtle needle line defects under live knitting tension at 3:03 AM before spreading across the roll.](/assets/defects_needleline_for_blog/defect_2026-12-25_03-03-12.jpg)
 
@@ -90,14 +90,14 @@ In **circular knitting**, we automated the *speed* of knitting decades ago—yet
 
 Until you bring **Jidoka** directly beneath the cylinder ring, **zero-defect knitting** remains a slogan rather than a daily reality.
 
-## Bringing **Jidoka** to the Circular Knitting Floor with **AltumTec**
+## Bringing **Jidoka** to the Circular Knitting Floor with **Altum AI Fabric Scanner**
 
-That is why we engineered **AltumTec** in Coimbatore as a **24/7 on-machine retrofit quality partner**—bringing true **Jidoka (Autonomation)** to existing circular knitting machines without forcing mills to replace their OEM fleets (Fukuhara, Mayer & Cie, Pailung, Terrot, and more).
+That is why **Altum Systems** engineered **Altum AI Fabric Scanner** in Coimbatore as a **24/7 on-machine retrofit quality partner**—bringing true **Jidoka (Autonomation)** to existing circular knitting machines without forcing mills to replace their OEM fleets (Fukuhara, Mayer & Cie, Pailung, Terrot, and more).
 
 With **real-time defect detection** mounted cleanly under the cylinder ring:
 
 * **Sees Every Stitch, 24/7:** Continuously monitors raw grey fabric for **needle lines**, **holes**, **drop stitches**, **oil stains**, and **Lycra breaks**.
-* **Instant Stop-Motion Trigger:** Halts the knitting machine automatically within centimeters of a defect occurring—saving the entire roll from becoming seconds.
+* **Instant Stop-Motion Trigger:** Halts the knitting machine automatically within a maximum of 2 inches of a defect occurring—saving the entire roll from becoming seconds.
 * **100% Offline & Mill-Private:** Runs at the edge directly inside your mill with zero cloud dependency and zero structural modifications to your machine frame.
 * **Buyer-Ready Digital Logs:** Every roll comes with indisputable photo logs of defects and timestamps—giving **mill owners**, **knitting managers**, and **fabric managers** total clarity and peace of mind.
 

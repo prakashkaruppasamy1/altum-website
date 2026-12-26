@@ -485,9 +485,9 @@ def render_post_page(post: dict[str, Any], all_posts: list[dict[str, Any]]) -> s
         <aside class="blog-cta-banner">
           <div class="blog-cta-text">
             <h3>Stop Full-Roll Rejections on Your Knitting Floor</h3>
-            <p>See Altum&rsquo;s dual-camera AI fabric scanner running on one of your circular knitting machines in Coimbatore, Tiruppur, or anywhere globally.</p>
+            <p>Test <strong>Altum AI Fabric Scanner</strong> (Single-Camera Standard or Dual-Camera Lycra variant) on one circular knitting machine&mdash;free up to customer satisfaction, max 30 days from handover.</p>
           </div>
-          <a href="/#contact" class="btn btn-corp-primary btn-lg">Schedule Free Machine Trial</a>
+          <a href="/#contact" class="btn btn-corp-primary btn-lg">Book a Free One-Machine Trial</a>
         </aside>
       </div>
     </article>

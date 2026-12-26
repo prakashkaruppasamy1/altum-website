@@ -52,7 +52,7 @@ UP and Bihar have land and labour availability. What Tamil Nadu has—and can wi
 Retrofitting your existing circular knitting fleet with **AI-powered under-cylinder fabric inspection** directly reduces your dependence on manual roll-checking without requiring you to replace expensive OEM machinery:
 
 1. **24/7 Zero-Fatigue Vigilance:** Unlike human inspectors, an under-cylinder computer vision system never gets tired at 3:00 AM and never takes unscheduled leave. It watches the knitted tube continuously right beneath the cylinder ring.
-2. **Instant Stop-Motion Protection:** The system connects directly to your machine’s stop-motion circuit, halting production within centimetres of a hole, needle line, drop stitch, oil stain, or Lycra break—before an entire roll is wasted.
+2. **Instant Stop-Motion Protection:** The system connects directly to your machine’s stop-motion circuit, halting production within a maximum of 2 inches of a hole, needle line, drop stitch, oil stain, or Lycra break—before an entire roll is wasted.
 3. **Do More with a Leaner Team:** Instead of having skilled supervisors walk aisles with flashlights checking fabric, your existing team focuses on high-value tasks: fixing root causes, preventive needle maintenance, and yarn creeling.
 4. **100% Offline Edge AI:** Engineered in Coimbatore for real mill conditions, the system runs locally inside your factory with zero cloud dependency—ensuring complete data privacy and uninterrupted operation even if internet connectivity drops.
 5. **Indisputable Digital Roll Logs:** Automatically generates timestamped, roll-by-roll photo logs and OEE metrics so you can dispatch to domestic and export buyers with complete confidence.

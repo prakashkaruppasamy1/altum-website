@@ -47,7 +47,7 @@ In Lean manufacturing, we track the **8 Wastes** using the acronym **DOWNTIME**.
 5. **Transportation:** Hauling defective rolls back and forth between knitting machines, inspection tables, and mending zones.
 6. **Inventory:** Defective or disputed grey rolls piling up in godowns while waiting for salvage decisions or buyer clearance.
 7. **Motion:** Supervisors walking back and forth across dozens of machines to manually record roll defects and downtime logs on clipboards.
-8. **Extra Processing:** Mending, re-inspecting, and re-packing fabric that should have been stopped at centimetre one.
+8. **Extra Processing:** Mending, re-inspecting, and re-packing fabric that should have been stopped within max 2 inches.
 
 Every single one of these wastes quietly erodes your **OEE**—especially **Availability** and **Quality**.
 
@@ -57,7 +57,7 @@ The Lean solution is a classic principle called **Jidoka**: *build quality into 
 
 When you combine automated **under-cylinder computer vision** with **standard digital shift handovers**:
 
-* **Instant Stop-Motion Protection:** Your machine halts within centimetres of a defect forming—turning a 22 kg rejection into a minor, repairable fault on the machine.
+* **Instant Stop-Motion Protection:** Your machine halts within a maximum of 2 inches of a defect forming—turning a 22 kg rejection into a minor, repairable fault on the machine.
 * **Fact-Based Shift Handovers:** Instead of relying on verbal updates from the night shift, the incoming morning shift opens a clean, digital roll-by-roll quality and photo log showing exactly which machines ran clean and which need a needle or sinker check.
 * **Root-Cause Elimination:** Your OEE climbs because your team fixes the root cause (a bent needle or loose elastane feeder) instead of managing rejected fabric downstream.
 
