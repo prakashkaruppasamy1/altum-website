@@ -525,30 +525,39 @@ def render_blog_index(posts: list[dict[str, Any]]) -> str:
     canonical = f"{SITE_URL}/blog/"
     categories = sorted({p.get("category", "AI Fabric Inspection") for p in posts})
 
-    filter_buttons = ['<button type="button" class="blog-filter-btn active" data-category="all">All Articles</button>']
+    cat_counts: dict[str, int] = {}
+    for p in posts:
+        c = p.get("category", "AI Fabric Inspection")
+        cat_counts[c] = cat_counts.get(c, 0) + 1
+
+    filter_buttons = [
+        f'<button type="button" class="editorial-topic-btn active" data-category="all"><span>All Articles</span><span class="topic-count">{len(posts)}</span></button>'
+    ]
     for cat in categories:
         filter_buttons.append(
-            f'<button type="button" class="blog-filter-btn" data-category="{html.escape(cat, quote=True)}">{html.escape(cat)}</button>'
+            f'<button type="button" class="editorial-topic-btn" data-category="{html.escape(cat, quote=True)}"><span>{html.escape(cat)}</span><span class="topic-count">{cat_counts.get(cat, 0)}</span></button>'
         )
 
-    cards_html = []
+    rows_html = []
     for p in posts:
         cat = p.get("category", "AI Fabric Inspection")
         img = html.escape(p.get("featuredImage", "/assets/hero-machine.png"), quote=True)
         alt = html.escape(p.get("featuredImageAlt", p["title"]), quote=True)
-        cards_html.append(
-            f"""          <article class="blog-card" data-category="{html.escape(cat, quote=True)}">
-            <a href="/blog/{p['slug']}/" class="blog-card-img-wrap">
+        rows_html.append(
+            f"""          <article class="editorial-post-row" data-category="{html.escape(cat, quote=True)}">
+            <a href="/blog/{p['slug']}/" class="editorial-post-thumb">
               <img src="{img}" alt="{alt}" loading="lazy">
             </a>
-            <div class="blog-card-body">
-              <div class="blog-card-meta">
-                <span class="blog-category-pill">{html.escape(cat)}</span>
-                <span>{format_date(p.get('date', TODAY))} &bull; {p['read_time']} min read</span>
-              </div>
+            <div class="editorial-post-content">
               <h2><a href="/blog/{p['slug']}/">{html.escape(p['title'])}</a></h2>
+              <div class="editorial-post-meta">
+                <span>{format_date(p.get('date', TODAY))}</span>
+                <span>&bull;</span>
+                <span>{p['read_time']} min read</span>
+                <span>&bull;</span>
+                <span class="editorial-cat-label">{html.escape(cat)}</span>
+              </div>
               <p>{html.escape(p['description'])}</p>
-              <a href="/blog/{p['slug']}/" class="blog-read-more">Read Article &rarr;</a>
             </div>
           </article>"""
         )
@@ -588,38 +597,74 @@ def render_blog_index(posts: list[dict[str, Any]]) -> str:
 <body>
 {site_header(active_blog=True)}
 
-  <main>
-    <section class="blog-index-hero">
-      <div class="container">
-        <span class="section-tag">Engineering &amp; Mill Insights</span>
-        <h1>Circular Knitting Quality &amp; AI Inspection Blog</h1>
-        <p class="blog-index-subtitle">
-          Practical guides on stopping Lycra cuts, needle lines, oil streaks, and full-roll rejections on modern circular knitting floors.
-        </p>
-        <div class="blog-filter-bar" id="blog-filter-bar">
-          {" ".join(filter_buttons)}
-        </div>
+  <main class="editorial-blog-main">
+    <div class="container">
+      <div class="editorial-blog-top">
+        <h1>Circular Knitting Quality &amp; AI Inspection Journal</h1>
+        <p>Practical notes from Coimbatore &amp; Tiruppur knitting floors on stopping needle lines, Lycra faults, and roll rejections.</p>
       </div>
-    </section>
 
-    <section class="blog-list-section">
-      <div class="container">
-        <div class="blog-grid" id="blog-grid">
-{chr(10).join(cards_html)}
+      <div class="editorial-blog-layout">
+        <!-- LEFT COLUMN: EDITORIAL ARTICLE FEED -->
+        <div class="editorial-main-col">
+          <div class="editorial-section-bar">
+            <span class="editorial-tab-label">Latest Articles</span>
+          </div>
+          <div class="editorial-post-list" id="blog-grid">
+{chr(10).join(rows_html)}
+          </div>
         </div>
+
+        <!-- RIGHT SIDEBAR: FEATURED, TOPICS & SPECS -->
+        <aside class="editorial-sidebar" aria-label="Blog Sidebar">
+          <div class="editorial-side-block">
+            <div class="editorial-section-bar">
+              <span class="editorial-tab-label">Featured Trial</span>
+            </div>
+            <div class="editorial-feature-card">
+              <img src="/assets/hero-machine.png" alt="Altum AI Fabric Scanner on circular knitting machine">
+              <div class="editorial-feature-overlay">
+                <span class="feature-badge">FREE 30-DAY TRIAL</span>
+                <h3>Test Altum AI Fabric Scanner on One Machine</h3>
+                <p>Free up to customer satisfaction (max 30 days from handover). Stops faults within max 2 inches.</p>
+                <a href="/#contact" class="btn btn-corp-primary btn-full">Book a Free One-Machine Trial</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="editorial-side-block">
+            <div class="editorial-section-bar">
+              <span class="editorial-tab-label">Topics</span>
+            </div>
+            <div class="editorial-topics-list" id="blog-filter-bar">
+              {"".join(filter_buttons)}
+            </div>
+          </div>
+
+          <div class="editorial-side-block">
+            <div class="editorial-section-bar">
+              <span class="editorial-tab-label">Scanner Variants</span>
+            </div>
+            <div class="editorial-specs-box">
+              <p><strong>Standard (1 Camera):</strong> Holes, needle drop, needle line, thick yarn, slub.</p>
+              <p><strong>Lycra (2 Cameras):</strong> Adds Lycra cut, jump, elastane-cotton &amp; count mix-ups.</p>
+              <a href="/#how-it-works" class="editorial-specs-link">See how it works &rarr;</a>
+            </div>
+          </div>
+        </aside>
       </div>
-    </section>
+    </div>
   </main>
 
 {site_footer()}
   <script>
-    document.querySelectorAll('#blog-filter-bar .blog-filter-btn').forEach((btn) => {{
+    document.querySelectorAll('#blog-filter-bar .editorial-topic-btn').forEach((btn) => {{
       btn.addEventListener('click', () => {{
-        document.querySelectorAll('#blog-filter-bar .blog-filter-btn').forEach((b) => b.classList.remove('active'));
+        document.querySelectorAll('#blog-filter-bar .editorial-topic-btn').forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
         const cat = btn.dataset.category;
-        document.querySelectorAll('#blog-grid .blog-card').forEach((card) => {{
-          card.style.display = (cat === 'all' || card.dataset.category === cat) ? '' : 'none';
+        document.querySelectorAll('#blog-grid .editorial-post-row').forEach((row) => {{
+          row.style.display = (cat === 'all' || row.dataset.category === cat) ? 'flex' : 'none';
         }});
       }});
     }});
